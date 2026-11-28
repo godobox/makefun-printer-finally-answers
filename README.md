@@ -1,8 +1,8 @@
 # makefun-printer-finally-answers
 
 [![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
-[![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/rank/godobox/makefun-printer-finally-answers.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
-[![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/reward/godobox/makefun-printer-finally-answers.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
+[![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/godobox/makefun-printer-finally-answers/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
+[![make.fun](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/godobox/makefun-printer-finally-answers/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
 
 Entry for the make.fun mini "The Printer Finally Answers" (https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907).
 
