@@ -3,6 +3,8 @@
 
 Writes the one-line comeback to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+
+The entry is 140 characters, inside the 240-character limit.
 """
 
 import os
